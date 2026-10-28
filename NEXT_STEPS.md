@@ -5,27 +5,26 @@ Single reference for completed work, incomplete work, known issues, exact next a
 ---
 
 ## Completed Work
-- Verified `/Users/saloniganvir/Projects/DecisionTwin` environment and confirmed 31 baseline tests passing.
-- Initialized Git repository and created baseline commit `a832337`.
-- Created timestamped backup `.backup_baseline_20261028/`.
-- Created `IMPLEMENTATION_TRACKER.md` and `IMPLEMENTATION_LOG.md`.
-- Phase 1 Complete (Git commit `a36ee28`): Knowledge base structure, ingestion engine, regulatory RAG retrieval with filters, 20 passing unit tests.
-- Phase 2 Complete (Git commit `67ba325`): Multi-factor risk profiler, tolerance vs capacity separation, 5 risk mismatch detections, educational suggestions, 9 passing unit tests.
+- **Baseline:** Verified `/Users/saloniganvir/Projects/DecisionTwin` environment and confirmed 31 baseline tests passing. Git repo initialized and baseline commit `a832337` created.
+- **Phase 1 (Regulatory Knowledge Foundation):** Authored 9 verified RBI, SEBI, and DICGC circulars; created `regulatory_index.json` and `regulatory_rules.json`; built `src/regulatory_ingestion.py` (schema validation, duplicate prevention, domain whitelisting, error logging) and `src/regulatory_knowledge.py` (TF-IDF retrieval, multi-attribute filtering, citations, 15-topic catalog). 20 unit tests verified.
+- **Phase 2 (Risk Profiler & Education):** Implemented `src/investment_risk_profiler.py` with multi-factor scoring, independent tolerance vs. capacity evaluation, 5 mismatch detectors, and SEBI suitability boundary logic. 9 unit tests verified.
+- **Phase 3 (Investment UI & Application Integration):** Implemented `src/investment_ui.py` with 4 interactive tabs, search chips, real-time validation, risk mismatch alert cards, explainable educational suggestions, and session state reset. Integrated into `app.py` under `"5. Investment Intelligence & Learning"` without impacting existing retail analytics pages.
+- **Phase 4 (End-to-End Validation & Hardening):** Implemented `tests/test_app_integration.py` (7 tests). Executed complete test suite (`tests/`): 67 passed, 0 failures. Verified Streamlit headless server startup and health check (`_stcore/health` returns HTTP 200 `ok`).
+- **Phase 5 (Documentation & Final Handoff):** Created and updated `IMPLEMENTATION_TRACKER.md`, `IMPLEMENTATION_LOG.md`, `README.md`, and `NEXT_STEPS.md`. All code committed cleanly to `main` branch.
 
 ## Incomplete Work
-- Phase 3: Investment UI & App Integration (UI, app.py integration, Tests)
-- Phase 4: End-to-End Validation & Hardening
-- Phase 5: Documentation & Final Handoff
+- None for the required scope (Phases 1–5).
+- *Out-of-Scope Roadmap Note:* Phases 4–7 from earlier roadmaps (live market feeds, automated order routing, paid LLM APIs) are explicitly deferred as per system boundary guidelines.
 
 ## Known Issues
-- None.
+- None. All 67 automated tests pass reliably in ~11 seconds with zero external network or paid API dependencies.
 
 ## Exact Next Action Required
-- Execute Checkpoint 5 & 6:
-  1. Implement `src/investment_ui.py` providing learning dashboard, questionnaire, risk profile results, mismatch alerts, RAG search with citations, education cards, explainable suggestions, empty/error states, and session state reset.
-  2. Integrate into `app.py` under section '5. Investment Intelligence & Learning' preserving existing pages.
-  3. Implement `tests/test_app_integration.py` and run tests.
+- Application is ready for user exploration. Launch with:
+  ```bash
+  source .venv/bin/activate
+  streamlit run app.py
+  ```
 
 ## Exact Tests That Remain to Be Run
-- `tests/test_app_integration.py`
-- Full test suite: `python -m pytest tests/ -q`
+- None. Complete test suite (`67 passed`) verified.
