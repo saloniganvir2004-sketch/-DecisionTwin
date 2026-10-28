@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Raw dataset files (keep raw immutable data excluded from git)
+data/raw/*
+!data/raw/.gitkeep
+
+# User Decisions / Local Journal (never store user data in public repository)
+data/decision_journal.json
+.decision_journal.json
+
+# macOS
+.DS_Store
+
+# Streamlit
+.streamlit/

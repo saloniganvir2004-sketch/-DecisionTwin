@@ -1,0 +1,27 @@
+{
+  "dataset_name": "Online Retail",
+  "source_landing_page": "https://archive.ics.uci.edu/dataset/352/online+retail",
+  "source_download_url": "https://archive.ics.uci.edu/static/public/352/online+retail.zip",
+  "download_timestamp": "2026-10-27T16:03:01Z",
+  "archive_file": {
+    "filename": "online_retail.zip",
+    "size_bytes": 23715478,
+    "sha256": "f5385cbb54bbebf7196389109c6b0621faab0c304e3702548165e71c84aede8b"
+  },
+  "raw_file": {
+    "filename": "Online Retail.xlsx",
+    "size_bytes": 23715344,
+    "sha256": "43465a06f2ccf7c8b5bd2892bc7defb52f97487934fe93b16ae4c3936424676d"
+  },
+  "expected_columns": [
+    "InvoiceNo",
+    "StockCode",
+    "Description",
+    "Quantity",
+    "InvoiceDate",
+    "UnitPrice",
+    "CustomerID",
+    "Country"
+  ],
+  "raw_records_count": 541909
+}
