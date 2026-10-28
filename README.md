@@ -1,9 +1,9 @@
 # DecisionTwin
 
-**Hybrid AI Business Decision Intelligence System**  
+**Hybrid AI Business Decision Intelligence & Regulatory Investment Education System**  
 *MSc AI & Data Analytics Research Project*
 
-DecisionTwin is an open-source, local-first decision simulation and risk-aware intelligence platform designed for small-to-medium retail operations. It combines time-series machine learning, conformal prediction uncertainty estimation, statistical change-point detection, Monte Carlo scenario simulation, Conditional Value at Risk (CVaR) optimization, and decision-reversal sensitivity thresholds.
+DecisionTwin is an open-source, local-first decision simulation, business analytics, and investor education platform. It combines time-series machine learning, conformal prediction uncertainty estimation, statistical change-point detection, Monte Carlo scenario simulation, Conditional Value at Risk (CVaR) optimization, and decision-reversal sensitivity thresholds with a verified Indian regulatory knowledge base (RBI, SEBI, DICGC) and transparent investment risk profiling.
 
 Strictly local-first: **Zero cloud dependencies, zero paid APIs, zero external LLM API costs.**
 
@@ -21,7 +21,7 @@ DecisionTwin adheres to an accessible, high-contrast light theme:
 
 ---
 
-## Information Architecture (4 Core Pages)
+## Information Architecture (5 Core Pages)
 
 1. **Overview**
    - Verified dataset provenance (UCI Online Retail dataset, 541,909 rows, SHA-256 verified).
@@ -49,6 +49,71 @@ DecisionTwin adheres to an accessible, high-contrast light theme:
    - Historical decision log with status indicators.
    - Post-decision outcome tracking to compare realized results against predicted intervals and evaluate decision regret.
 
+5. **Investment Intelligence & Learning (New)**
+   - **Local Regulatory Knowledge Retrieval (RAG)**: Searchable interface backed by verified official publications from RBI, SEBI, and DICGC. Returns traceable passages with verified URLs, publication dates, and explicit verification status (`VERIFIED_CURRENT`).
+   - **15+ Topic Comprehensive Investor Education Catalog**: Structured explanations, why it matters, main risks, real-world examples, misconceptions, decision questions, and regulatory citations covering Foundations, Risk Management, Economics, Banking & Debt, Securities Markets, Alternative Investments, High-Risk Instruments (F&O 93% loss study), and Fraud Awareness.
+   - **Multi-Factor Risk Profiling Questionnaire**: Evaluates financial goal, investment horizon, unexpected liquidity needs, psychological risk tolerance, and balance-sheet capacity for loss.
+   - **Risk Mismatch Detection**: Identifies 5 critical solvency hazards:
+     1. High risk tolerance vs. very low loss capacity (enforcing capacity precedence per SEBI circular).
+     2. Short horizon (<1 year) combined with volatile equity growth goals.
+     3. Insufficient emergency reserves (<3 months).
+     4. Essential living expenses funded from volatile capital.
+     5. Guaranteed high-return fallacies and Ponzi scheme alerts.
+   - **Explainable Educational Suggestions**: Generates transparent suggestions categorized as Conservative, Moderate, or Growth-oriented with explicit downside risks, liquidity parameters, and supporting regulatory sources.
+   - **Privacy-Preserving Reset**: All personal answers reside strictly in Streamlit session state and can be instantly cleared via the interactive Reset button.
+
+---
+
+## Regulatory Knowledge Base Structure
+
+The local knowledge base resides in `knowledge_base/`:
+```
+knowledge_base/
+├── regulatory_index.json         # Master index of registered official documents
+├── regulatory_rules.json         # Traceable rules mapped to source references
+├── ingestion_errors.jsonl        # Log of parsing, validation, or network errors
+├── rbi/                          # Extracted text of official RBI circulars & directions
+├── sebi/                         # Extracted text of SEBI regulations & research studies
+├── sources/                      # Reserved for raw source downloads
+├── regulations/                  # Statutory regulatory texts
+└── education/                    # Public investor education handbooks
+```
+
+### Registered Official Sources
+1. `DICGC-ACT-DEPOSIT-INSURANCE`: DICGC Guide to Deposit Insurance Limits (₹5 Lakh per depositor).
+2. `RBI-DIR-DIGITAL-LENDING-2022`: RBI Guidelines on Digital Lending & Key Fact Statements (KFS).
+3. `RBI-EDU-FINANCIAL-AWARENESS`: RBI Financial Awareness & Cyber Fraud Messages.
+4. `SEBI-REG-IA-2013`: SEBI (Investment Advisers) Regulations, 2013 (Regulation 16 & 17 Suitability).
+5. `SEBI-CIRC-RISK-PROFILING-2020`: SEBI Circular on IA Guidelines & Risk Profiling.
+6. `SEBI-STUDY-DERIVATIVES-2024`: SEBI Research Report on Retail F&O Losses (93% Net Loss Rate).
+7. `SEBI-EDU-INVESTOR-CHARTER`: SEBI Investor Charter in Securities Market & SCORES.
+8. `SEBI-CIRC-UNREG-FINFLUENCERS-2024`: SEBI Measures on Unregistered Finfluencers.
+9. `SEBI-EDU-MUTUAL-FUNDS`: SEBI Investor Guide to Mutual Funds, ETFs, and Asset Allocation.
+
+### Updating Regulatory Documents
+
+To ingest or update a regulatory source, use `src/regulatory_ingestion.py`:
+```python
+from src.regulatory_ingestion import RegulatoryKnowledgeBase
+
+kb = RegulatoryKnowledgeBase()
+new_source = {
+    "document_id": "SEBI-REG-SAMPLE-2026",
+    "title": "SEBI Updated Regulations",
+    "regulator": "SEBI",
+    "document_type": "BINDING_REGULATION",
+    "official_url": "https://www.sebi.gov.in/legal/sample.html",
+    "publication_date": "2026-01-15",
+    "last_checked_date": "2026-10-28",
+    "verification_status": "VERIFIED_CURRENT",
+    "relevant_topics": ["suitability", "disclosure"],
+    "extracted_text_path": "sebi/sample.txt",
+    "applicable_limitations": "Applies to registered entities.",
+}
+# Ingest local verified text (rejects overwriting VERIFIED_CURRENT with unverified content)
+ok, msg = kb.ingest_document(new_source, "Clean extracted official text...")
+```
+
 ---
 
 ## Setup & Run Instructions
@@ -56,18 +121,18 @@ DecisionTwin adheres to an accessible, high-contrast light theme:
 ### 1. Environment Setup
 
 ```bash
-# Create and activate virtual environment
-python3 -m venv .venv
+# Activate existing virtual environment
 source .venv/bin/activate
 
-# Install pinned dependencies
-pip install -r requirements.txt
+# Or create fresh if needed:
+# python3 -m venv .venv
+# source .venv/bin/activate
+# pip install -r requirements.txt
 ```
 
 ### 2. Dataset Setup
 
-The official **UCI Online Retail dataset** is downloaded and kept immutable in `data/raw/`:
-
+The official **UCI Online Retail dataset** is kept in `data/raw/`:
 ```bash
 # Verify file integrity
 shasum -a 256 "data/raw/Online Retail.xlsx"
@@ -76,16 +141,32 @@ shasum -a 256 "data/raw/Online Retail.xlsx"
 
 ### 3. Run Automated Tests
 
-All 24 automated tests use synthetic fixtures and run in under 3 seconds:
-
+The complete test suite contains **67 tests** across 8 test suites and runs in ~11 seconds:
 ```bash
-pytest tests/ -v
+python -m pytest tests/ -q
 ```
+Coverage:
+- `tests/test_analytics.py`: 6 passed
+- `tests/test_data_loader.py`: 6 passed
+- `tests/test_data_validation.py`: 8 passed
+- `tests/test_decision_engine.py`: 11 passed
+- `tests/test_regulatory_kb.py`: 11 passed
+- `tests/test_regulatory_rag.py`: 9 passed
+- `tests/test_risk_profiler.py`: 9 passed
+- `tests/test_app_integration.py`: 7 passed
 
 ### 4. Launch the Streamlit Application
 
 ```bash
 streamlit run app.py
 ```
-
 Open `http://localhost:8501` in your browser.
+
+---
+
+## Important Disclaimers & Regulatory Limitations
+
+- **Educational & Decision-Support Notice**: DecisionTwin provides decision-support analysis and general financial education. It does **NOT** provide personalized investment recommendations, securities advice, or buy/sell calls for specific equity shares, debt securities, or mutual fund schemes.
+- **Not a Registered Investment Adviser**: DecisionTwin is an academic research application and is not registered with the Securities and Exchange Board of India (SEBI) as an Investment Adviser (IA) or Research Analyst (RA), nor is it affiliated with the Reserve Bank of India (RBI).
+- **Prohibition of Guaranteed Returns**: In accordance with SEBI Regulations and economic reality, market-linked investments carry risk of loss and cannot guarantee returns or capital preservation.
+- **Privacy Assurance**: DecisionTwin does not persist personal financial questionnaire answers to disk or external databases. Answers are stored in temporary Streamlit session state and can be cleared at any time.

@@ -45,6 +45,7 @@ from src.data_validation import (
     clean_dataset_with_rationale,
     validate_dataset,
 )
+from src.investment_ui import render_investment_intelligence_page
 from src.decision_engine import (
     calculate_cost_reversal_threshold,
     calculate_elasticity_reversal_threshold,
@@ -206,11 +207,18 @@ def main():
             "2. Explore Data",
             "3. Decision Lab",
             "4. Decision Journal",
+            "5. Investment Intelligence & Learning",
         ],
         label_visibility="collapsed",
     )
 
     st.sidebar.divider()
+
+    if "5. Investment Intelligence & Learning" in selected_page:
+        st.sidebar.info("Currently viewing Investment Intelligence & Learning. Select pages 1-4 for business retail analytics.")
+        render_investment_intelligence_page()
+        return
+
     st.sidebar.markdown("### Data Provenance")
 
     has_default = DEFAULT_RAW_PATH.exists()
@@ -249,6 +257,8 @@ def main():
         render_decision_lab_page(clean_df, daily_df)
     elif "4. Decision Journal" in selected_page:
         render_decision_journal_page()
+    elif "5. Investment Intelligence & Learning" in selected_page:
+        render_investment_intelligence_page()
 
 
 # ---------------------------------------------------------------------------

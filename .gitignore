@@ -28,3 +28,6 @@ data/decision_journal.json
 
 # Streamlit
 .streamlit/
+
+# Backups
+.backup_baseline_*/
