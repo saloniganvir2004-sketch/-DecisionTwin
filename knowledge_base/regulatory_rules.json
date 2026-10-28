@@ -1,0 +1,116 @@
+[
+  {
+    "rule_id": "RULE-SEBI-IA-SUITABILITY",
+    "plain_language_description": "Investment recommendations must be suitable to the client risk profile and financial situation; decline advice if client info is insufficient.",
+    "source_id": "SEBI-REG-IA-2013",
+    "supporting_section_reference": "Regulation 17(a)-(e), SEBI (Investment Advisers) Regulations, 2013",
+    "regulatory_classification": "BINDING_REGULATION",
+    "verification_status": "VERIFIED_CURRENT",
+    "effective_status_notes": "Binding statutory obligation for investment advisers under SEBI Act.",
+    "application_behaviour": "DecisionTwin must maintain educational boundaries, decline security-specific buy/sell advice, and require sufficient answers before assessment.",
+    "test_cases": [
+      "test_insufficient_info_declines_suitability",
+      "test_suitability_boundary_no_ticker_recommendations"
+    ],
+    "review_requirements": "Annual audit against SEBI IA amendments."
+  },
+  {
+    "rule_id": "RULE-SEBI-IA-RISK-PROFILING",
+    "plain_language_description": "Risk profiling must gather objective, horizon, experience, capacity for loss, and risk tolerance, using documented and disclosed tools.",
+    "source_id": "SEBI-REG-IA-2013",
+    "supporting_section_reference": "Regulation 16(a)-(e), SEBI (Investment Advisers) Regulations, 2013",
+    "regulatory_classification": "BINDING_REGULATION",
+    "verification_status": "VERIFIED_CURRENT",
+    "effective_status_notes": "Binding statutory requirement.",
+    "application_behaviour": "Structured multi-factor questionnaire covering objective, horizon, liquidity, tolerance, and loss capacity without opaque scoring.",
+    "test_cases": [
+      "test_questionnaire_covers_all_mandated_factors",
+      "test_transparent_profiling_rubric"
+    ],
+    "review_requirements": "Annual review against SEBI inspection circulars."
+  },
+  {
+    "rule_id": "RULE-SEBI-TOLERANCE-VS-CAPACITY",
+    "plain_language_description": "Risk profiling must strictly distinguish between psychological willingness to take risk (tolerance) and financial ability to absorb loss (capacity).",
+    "source_id": "SEBI-CIRC-RISK-PROFILING-2020",
+    "supporting_section_reference": "Section 1.2, SEBI Circular SEBI/HO/IMD/DF1/CIR/P/2020/182",
+    "regulatory_classification": "DIRECTION_CIRCULAR",
+    "verification_status": "VERIFIED_CURRENT",
+    "effective_status_notes": "Regulatory direction issued by SEBI.",
+    "application_behaviour": "If user expresses high risk tolerance but has low capacity for loss, flag tension and enforce safety constraint.",
+    "test_cases": [
+      "test_high_tolerance_low_capacity_tension_flagged"
+    ],
+    "review_requirements": "Review against SEBI IA compliance circulars."
+  },
+  {
+    "rule_id": "SAFEGUARD-NO-GUARANTEED-RETURNS",
+    "plain_language_description": "Prohibit any promise, claim, or implication of guaranteed or risk-free returns in market-linked investments.",
+    "source_id": "SEBI-REG-IA-2013",
+    "supporting_section_reference": "Regulation 19(2), SEBI (IA) Regulations, 2013 & Section 2.2 SEBI Circular 2020",
+    "regulatory_classification": "INTERNAL_SAFEGUARD",
+    "verification_status": "VERIFIED_CURRENT",
+    "effective_status_notes": "Internal product-design safeguard derived from SEBI statutory prohibitions.",
+    "application_behaviour": "Flag and reject any claims of guaranteed returns in market-linked securities or educational outputs.",
+    "test_cases": [
+      "test_rejection_of_guaranteed_return_claims"
+    ],
+    "review_requirements": "Quarterly content review."
+  },
+  {
+    "rule_id": "RULE-SEBI-DERIVATIVES-RISK-DISCLOSURE",
+    "plain_language_description": "Disclose that 93% of individual retail traders in equity derivatives (F&O) incur net losses, averaging ₹2 Lakh per trader.",
+    "source_id": "SEBI-STUDY-DERIVATIVES-2024",
+    "supporting_section_reference": "Executive Summary, SEBI F&O Study (September 2024)",
+    "regulatory_classification": "DIRECTION_CIRCULAR",
+    "verification_status": "VERIFIED_CURRENT",
+    "effective_status_notes": "Official empirical study findings.",
+    "application_behaviour": "Whenever derivatives or leverage are discussed, prominently surface the 93% loss statistic and transaction cost impact.",
+    "test_cases": [
+      "test_derivatives_topic_surfaces_93_percent_loss_statistic"
+    ],
+    "review_requirements": "Check for updated SEBI market research reports."
+  },
+  {
+    "rule_id": "RULE-RBI-DICGC-DEPOSIT-LIMIT",
+    "plain_language_description": "Bank deposits are insured up to ₹5,00,000 per depositor per bank in the same right and capacity; corporate FDs and NBFCs are excluded.",
+    "source_id": "DICGC-ACT-DEPOSIT-INSURANCE",
+    "supporting_section_reference": "Section 16, DICGC Act, 1961 (Amended 2021)",
+    "regulatory_classification": "BINDING_REGULATION",
+    "verification_status": "VERIFIED_CURRENT",
+    "effective_status_notes": "Enacted legislation and official DICGC limits.",
+    "application_behaviour": "Explain ₹5 Lakh coverage accurately, clarify separate bank allocations and NBFC exclusions.",
+    "test_cases": [
+      "test_deposit_insurance_citations_and_limit"
+    ],
+    "review_requirements": "Verify whenever DICGC statutory limits change."
+  },
+  {
+    "rule_id": "SAFEGUARD-CREDENTIAL-PROTECTION",
+    "plain_language_description": "Never request, collect, process, or store user banking credentials, passwords, PINs, card CVVs, or OTPs.",
+    "source_id": "RBI-EDU-FINANCIAL-AWARENESS",
+    "supporting_section_reference": "Section 2, RBI Financial Awareness & Cyber Security Guidelines",
+    "regulatory_classification": "INTERNAL_SAFEGUARD",
+    "verification_status": "VERIFIED_CURRENT",
+    "effective_status_notes": "Internal product safeguard derived from RBI fraud warnings.",
+    "application_behaviour": "Questionnaires and data loaders strictly avoid credential inputs and validate input sanitization.",
+    "test_cases": [
+      "test_no_credential_fields_in_questionnaire"
+    ],
+    "review_requirements": "Ongoing security audit."
+  },
+  {
+    "rule_id": "SAFEGUARD-HORIZON-LIQUIDITY-ALIGNMENT",
+    "plain_language_description": "Short investment horizons (<1 year) or high liquidity needs are unsuitable for volatile growth equities; highlight capital preservation.",
+    "source_id": "SEBI-EDU-MUTUAL-FUNDS",
+    "supporting_section_reference": "Section 3 & 5, SEBI Investor Guide to Mutual Funds & Asset Allocation",
+    "regulatory_classification": "INTERNAL_SAFEGUARD",
+    "verification_status": "VERIFIED_CURRENT",
+    "effective_status_notes": "Internal financial planning safeguard informed by SEBI investor education.",
+    "application_behaviour": "If horizon < 1 year or liquidity need is high, alert user that equity volatility poses severe loss risk for short-term needs.",
+    "test_cases": [
+      "test_short_horizon_flags_liquidity_volatility_risk"
+    ],
+    "review_requirements": "Biannual education review."
+  }
+]

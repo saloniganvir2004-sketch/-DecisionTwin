@@ -1,0 +1,192 @@
+{
+  "DICGC-ACT-DEPOSIT-INSURANCE": {
+    "document_id": "DICGC-ACT-DEPOSIT-INSURANCE",
+    "title": "DICGC Guide to Deposit Insurance and Protection Limits",
+    "regulator": "DICGC",
+    "document_type": "BINDING_REGULATION",
+    "official_url": "https://www.dicgc.org.in/FD_A-GuideToDepositInsurance.html",
+    "publication_date": "2021-08-13",
+    "last_checked_date": "2026-10-28",
+    "verification_status": "VERIFIED_CURRENT",
+    "relevant_topics": [
+      "bank deposits",
+      "deposit insurance",
+      "DICGC",
+      "capital preservation",
+      "liquidity"
+    ],
+    "extracted_text_path": "rbi/rbi_dicgc_deposit_insurance.txt",
+    "applicable_limitations": "Applies exclusively to insured commercial and cooperative banks in India up to ₹5 Lakh per depositor. Does not cover corporate deposits or NBFCs.",
+    "amendment_date": null,
+    "content_sha256": "b06467d689b06e43b1afc55486b0d989e5f075d1fca4b0f20627f7825e662627"
+  },
+  "RBI-DIR-DIGITAL-LENDING-2022": {
+    "document_id": "RBI-DIR-DIGITAL-LENDING-2022",
+    "title": "RBI Guidelines on Digital Lending and Consumer Protection",
+    "regulator": "RBI",
+    "document_type": "DIRECTION_CIRCULAR",
+    "official_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12382&Mode=0",
+    "publication_date": "2022-09-02",
+    "last_checked_date": "2026-10-28",
+    "verification_status": "VERIFIED_CURRENT",
+    "relevant_topics": [
+      "digital lending",
+      "borrowing costs",
+      "consumer protection",
+      "data privacy",
+      "KFS"
+    ],
+    "extracted_text_path": "rbi/rbi_digital_lending_guidelines_2022.txt",
+    "applicable_limitations": "Binding on RBI Regulated Entities (Commercial Banks, NBFCs, Co-operative Banks).",
+    "amendment_date": null,
+    "content_sha256": "38aa2b77bf170fdecbd9ac6e922ed098686fbd133abcaeaf4a011d278e300c59"
+  },
+  "RBI-EDU-FINANCIAL-AWARENESS": {
+    "document_id": "RBI-EDU-FINANCIAL-AWARENESS",
+    "title": "RBI Financial Awareness and Fraud Prevention Messages",
+    "regulator": "RBI",
+    "document_type": "INVESTOR_EDUCATION",
+    "official_url": "https://rbi.org.in/FinancialEducation/FinancialAwarenessMessages.aspx",
+    "publication_date": "2023-01-15",
+    "last_checked_date": "2026-10-28",
+    "verification_status": "VERIFIED_CURRENT",
+    "relevant_topics": [
+      "fraud awareness",
+      "emergency funds",
+      "borrowing costs",
+      "ponzi schemes",
+      "cyber security"
+    ],
+    "extracted_text_path": "rbi/rbi_financial_awareness_and_fraud_prevention.txt",
+    "applicable_limitations": "General financial education principles and consumer alerts issued by RBI.",
+    "amendment_date": null,
+    "content_sha256": "3286519d1cde6d569e37d63e94edc0b069fc24b13f96074bea24e37a94387872"
+  },
+  "SEBI-REG-IA-2013": {
+    "document_id": "SEBI-REG-IA-2013",
+    "title": "SEBI (Investment Advisers) Regulations, 2013 (Risk Profiling and Suitability)",
+    "regulator": "SEBI",
+    "document_type": "BINDING_REGULATION",
+    "official_url": "https://www.sebi.gov.in/legal/regulations/jan-2013/securities-and-exchange-board-of-india-investment-advisers-regulations-2013_24151.html",
+    "publication_date": "2013-01-21",
+    "last_checked_date": "2026-10-28",
+    "verification_status": "VERIFIED_CURRENT",
+    "relevant_topics": [
+      "investment advisers",
+      "risk profiling",
+      "suitability",
+      "regulations",
+      "disclosures"
+    ],
+    "extracted_text_path": "sebi/sebi_ia_regulations_2013_suitability.txt",
+    "applicable_limitations": "Statutory regulations governing registered investment advisers in India under SEBI Act.",
+    "amendment_date": "2020-07-03",
+    "content_sha256": "4febe5eb28d32143c4766bcb900d6d49e8e9e689df5c65444352899b1ea0c9df"
+  },
+  "SEBI-CIRC-RISK-PROFILING-2020": {
+    "document_id": "SEBI-CIRC-RISK-PROFILING-2020",
+    "title": "SEBI Circular on Guidelines for Investment Advisers and Risk Profiling",
+    "regulator": "SEBI",
+    "document_type": "DIRECTION_CIRCULAR",
+    "official_url": "https://www.sebi.gov.in/legal/circulars/sep-2020/guidelines-for-investment-advisers_47640.html",
+    "publication_date": "2020-09-23",
+    "last_checked_date": "2026-10-28",
+    "verification_status": "VERIFIED_CURRENT",
+    "relevant_topics": [
+      "risk profiling",
+      "capacity for loss",
+      "risk tolerance",
+      "client questionnaire",
+      "suitability"
+    ],
+    "extracted_text_path": "sebi/sebi_risk_profiling_circular_2020.txt",
+    "applicable_limitations": "Prescribes operational standards for risk profiling and prohibits assured return promises.",
+    "amendment_date": null,
+    "content_sha256": "54719d9866ca4e26841cf49767e35c7b7ba5919510853a80c4e7280c4403a2e8"
+  },
+  "SEBI-STUDY-DERIVATIVES-2024": {
+    "document_id": "SEBI-STUDY-DERIVATIVES-2024",
+    "title": "SEBI Research Report on Analysis of Profit and Loss of Individual Traders in Equity F&O",
+    "regulator": "SEBI",
+    "document_type": "DIRECTION_CIRCULAR",
+    "official_url": "https://www.sebi.gov.in/reports-and-statistics/research/sep-2024/study-on-equity-f-and-o_86981.html",
+    "publication_date": "2024-09-23",
+    "last_checked_date": "2026-10-28",
+    "verification_status": "VERIFIED_CURRENT",
+    "relevant_topics": [
+      "derivatives",
+      "futures and options",
+      "risk and return",
+      "leverage",
+      "trading losses"
+    ],
+    "extracted_text_path": "sebi/sebi_derivatives_study_2024.txt",
+    "applicable_limitations": "Empirical market study analyzing 1 crore+ individual retail trader accounts over FY22-FY24.",
+    "amendment_date": null,
+    "content_sha256": "f0752ec126e8f4d96653f46fc585bfc51b6d00d66065abf7a3710c234990e003"
+  },
+  "SEBI-EDU-INVESTOR-CHARTER": {
+    "document_id": "SEBI-EDU-INVESTOR-CHARTER",
+    "title": "SEBI Investor Charter in Securities Market",
+    "regulator": "SEBI",
+    "document_type": "INVESTOR_EDUCATION",
+    "official_url": "https://investor.sebi.gov.in/investor-charter.html",
+    "publication_date": "2021-11-17",
+    "last_checked_date": "2026-10-28",
+    "verification_status": "VERIFIED_CURRENT",
+    "relevant_topics": [
+      "investor rights",
+      "responsibilities",
+      "SCORES",
+      "grievance redressal",
+      "investor protection"
+    ],
+    "extracted_text_path": "sebi/sebi_investor_charter.txt",
+    "applicable_limitations": "Public charter defining rights and responsibilities of investors in Indian securities markets.",
+    "amendment_date": null,
+    "content_sha256": "3d3b24dba42afd596cea3b947a608ee777a1ef3591a20106286c8a96d36e7807"
+  },
+  "SEBI-CIRC-UNREG-FINFLUENCERS-2024": {
+    "document_id": "SEBI-CIRC-UNREG-FINFLUENCERS-2024",
+    "title": "SEBI Measures on Unregistered Finfluencers and Associations",
+    "regulator": "SEBI",
+    "document_type": "DIRECTION_CIRCULAR",
+    "official_url": "https://www.sebi.gov.in/legal/circulars/aug-2024/associations-with-unregulated-entities_86221.html",
+    "publication_date": "2024-08-27",
+    "last_checked_date": "2026-10-28",
+    "verification_status": "VERIFIED_CURRENT",
+    "relevant_topics": [
+      "finfluencers",
+      "unregistered advice",
+      "fraud awareness",
+      "investor protection",
+      "social media"
+    ],
+    "extracted_text_path": "sebi/sebi_unregistered_advisers_circular_2024.txt",
+    "applicable_limitations": "Regulates interaction between SEBI registered entities and unregistered social media influencers.",
+    "amendment_date": null,
+    "content_sha256": "e0c43a8c92531094dce1d3fee30042112f395106fd7528ed34598944ea1e6624"
+  },
+  "SEBI-EDU-MUTUAL-FUNDS": {
+    "document_id": "SEBI-EDU-MUTUAL-FUNDS",
+    "title": "SEBI Investor Guide to Mutual Funds, ETFs, and Asset Allocation",
+    "regulator": "SEBI",
+    "document_type": "INVESTOR_EDUCATION",
+    "official_url": "https://investor.sebi.gov.in/mutual-funds.html",
+    "publication_date": "2023-05-10",
+    "last_checked_date": "2026-10-28",
+    "verification_status": "VERIFIED_CURRENT",
+    "relevant_topics": [
+      "mutual funds",
+      "ETFs",
+      "diversification",
+      "NAV",
+      "expense ratio",
+      "risk-o-meter"
+    ],
+    "extracted_text_path": "sebi/sebi_mutual_funds_education.txt",
+    "applicable_limitations": "Educational guide for retail investors explaining fund categories, TER, and diversification principles.",
+    "amendment_date": null,
+    "content_sha256": "6b1c098b97f196364523c5fbcb2fbc2afb40c952a3a04e4a6be691b3e27fe8c3"
+  }
+}

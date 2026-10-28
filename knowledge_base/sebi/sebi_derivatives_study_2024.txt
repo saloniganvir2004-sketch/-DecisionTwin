@@ -1,0 +1,26 @@
+SECURITIES AND EXCHANGE BOARD OF INDIA
+STUDY ON ANALYSIS OF PROFIT AND LOSS OF INDIVIDUAL TRADERS IN EQUITY DERIVATIVES (F&O) SEGMENT
+Publication Date: September 23, 2024
+Regulator: SEBI
+Official URL: https://www.sebi.gov.in/reports-and-statistics/research/sep-2024/study-on-equity-f-and-o_86981.html
+Document Type: DIRECTION_CIRCULAR
+
+EXECUTIVE SUMMARY AND KEY FINDINGS FOR INVESTORS:
+
+1. MASSIVE LOSSES BY INDIVIDUAL TRADERS
+During FY 2021-22 to FY 2023-24:
+- 93% of over 1 crore (10 million) individual traders in the Equity Derivatives (Futures & Options) segment incurred net losses.
+- The average net loss per loss-making trader stood at approximately ₹2.0 lakh (including transaction costs) over the 3-year period.
+- For FY 2023-24 specifically, 91.1% of individual traders made net losses, aggregating to a cumulative loss exceeding ₹52,400 crore in that year alone.
+- Only approximately 7.2% of individual traders made a net profit across the period, and only 1% made net profits exceeding ₹1 lakh after accounting for transaction costs.
+
+2. IMPACT OF TRANSACTION COSTS
+- Transaction and execution costs (brokerage, exchange turnover fees, STT, GST, and SEBI turnover charges) compounded individual losses significantly.
+- On average, loss-makers spent an additional 28% of their net trading losses on transaction costs.
+
+3. YOUTH AND LOW-INCOME EXPOSURE RISK
+- A significant proportion of loss-making individual traders were young (under 30 years) and individuals from non-metro areas with limited annual disposable income.
+- Frequent intraday and weekly options buying without risk-hedging mechanisms was the primary driver of catastrophic capital destruction.
+
+4. INVESTOR EDUCATION MANDATE
+SEBI advises retail investors to understand that derivative contracts (Options and Futures) are leveraged instruments primarily designed for risk hedging and institutional risk transfer, NOT high-probability lottery tickets or low-risk wealth generation mechanisms.

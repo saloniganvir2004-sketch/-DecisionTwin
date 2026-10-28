@@ -1,0 +1,32 @@
+RESERVE BANK OF INDIA
+GUIDELINES ON DIGITAL LENDING
+Notification No: RBI/2022-23/111 DOR.CRE.REC.66/21.07.001/2022-23
+Dated: September 02, 2022
+Regulator: RBI
+Official URL: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12382&Mode=0
+
+1. APPLICABILITY
+These guidelines apply to all Regulated Entities (REs) including Commercial Banks, Primary (Urban) Co-operative Banks, State Co-operative Banks, District Central Co-operative Banks, and Non-Banking Financial Companies (NBFCs).
+
+2. KEY REGULATORY MANDATES
+2.1 Loan Disbursal and Repayment:
+All loan disbursals and repayments are required to be executed only between the bank account of the borrower and the RE without any pass-through or pool account of any third party including Lending Service Providers (LSPs).
+
+2.2 Prohibition of Hidden Charges:
+Any fees, charges, etc., payable to LSPs in the credit intermediation process shall be paid directly by the RE and not by the borrower. No fees, charges, etc. shall be directly charged to the borrower by the LSP.
+
+2.3 Key Fact Statement (KFS):
+A standardized Key Fact Statement (KFS) in plain language must be provided to the borrower before the execution of the loan agreement. The KFS must transparently disclose:
+- All-inclusive Annual Percentage Rate (APR) representing the total cost of credit.
+- Loan term and repayment schedule.
+- Cooling-off / look-up period during which borrowers can exit digital loans by paying the principal and proportionate APR without any penalty.
+- Contact details of Grievance Redressal Officer.
+
+2.4 Data Privacy and Access Restrictions:
+- Regulated Entities must ensure that Lending Service Providers or digital apps do not access mobile phone resources such as file and media, contact lists, call logs, and telephony functions.
+- One-time access can be taken for camera, microphone, or location solely for onboarding and KYC requirements with explicit customer consent.
+- All biometric data must not be stored unless permitted under statutory guidelines.
+- Data collected must be strictly need-based with clear consent and deletion options.
+
+2.5 Prohibition of Automatic Credit Limit Increases:
+Automatic increase in credit limit without explicit consent of the borrower on each occasion is strictly prohibited.

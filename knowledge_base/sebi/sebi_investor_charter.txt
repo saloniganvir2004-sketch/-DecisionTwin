@@ -1,0 +1,27 @@
+SECURITIES AND EXCHANGE BOARD OF INDIA
+INVESTOR CHARTER IN SECURITIES MARKET
+Official Source: SEBI Investor Education Portal
+Regulator: SEBI
+Official URL: https://investor.sebi.gov.in/investor-charter.html
+Document Type: INVESTOR_EDUCATION
+
+VISION:
+To protect the interests of investors in securities and to promote the development of, and to regulate the securities market.
+
+MISSION:
+To provide a fair, transparent, and efficient securities market where investors can participate with confidence.
+
+RIGHTS OF INVESTORS:
+1. Right to get fair and equitable treatment in the securities market.
+2. Right to expect quality services from SEBI-recognized market infrastructure institutions and registered intermediaries.
+3. Right to receive all relevant information and statutory disclosures before investing.
+4. Right to receive prompt grievance redressal through the SCORES (SEBI Complaints Redress System) portal (scores.sebi.gov.in) and Online Dispute Resolution (ODR) portal.
+5. Right to transparent pricing, clear contract notes, and explicit disclosure of fees, commissions, and charges.
+
+RESPONSIBILITIES OF INVESTORS:
+1. Deal only with SEBI-registered intermediaries. Verify registration number on the SEBI website (www.sebi.gov.in).
+2. Carefully read and understand all offer documents, scheme information documents (SID), and Key Information Memorandums (KIM) before making an investment.
+3. Assess the risk-return profile of the investment and its compatibility with your financial goals, investment horizon, and loss-bearing capacity.
+4. Do not fall prey to promises of guaranteed, unrealistic, or assured returns in the securities market.
+5. Never transfer money to personal accounts of advisers, research analysts, or relationship managers.
+6. Safeguard trading credentials, demat accounts, and OTPs.

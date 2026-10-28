@@ -1,0 +1,20 @@
+SECURITIES AND EXCHANGE BOARD OF INDIA
+MEASURES TO ADDRESS UNREGISTERED FINANCIAL INFLUENCERS AND UNAUTHORIZED ADVICE
+Board Decision & Circular Ref: SEBI/LAD-NRO/GN/2024/188
+Dated: August 27, 2024
+Regulator: SEBI
+Official URL: https://www.sebi.gov.in/legal/circulars/aug-2024/associations-with-unregulated-entities_86221.html
+Document Type: DIRECTION_CIRCULAR
+
+REGULATORY MANDATES ON FINANCIAL INFLUENCERS (FINFLUENCERS):
+1. Prohibition of Association:
+SEBI registered entities, including stockbrokers, mutual fund houses, investment advisers, and research analysts, are strictly prohibited from having any direct or indirect association (including referral fees, marketing partnerships, or advertising contracts) with any person or entity who provides advice or recommendations relating to securities, or makes any claim of assured returns without SEBI registration.
+
+2. Exemption for Pure Investor Education:
+Persons who are engaged exclusively in investor education, general financial awareness, and financial literacy without providing security-specific recommendations, trading tips, or promising returns are permitted. However, they must not introduce clients directly to trading platforms for consideration or referral benefits.
+
+3. Red Flags for Investors:
+Investors are warned against:
+- Telegram or WhatsApp channels promising 'sure-shot multbagger calls' or insider information.
+- Influencers sharing doctored screenshot profits or claiming algorithmic trading bots with 100% win rates.
+- Unregistered entities taking custody of investor funds or running pooled portfolio management without a SEBI Portfolio Manager license.

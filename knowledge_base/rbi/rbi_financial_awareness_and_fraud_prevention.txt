@@ -1,0 +1,16 @@
+RESERVE BANK OF INDIA
+FINANCIAL EDUCATION AND FRAUD AWARENESS HANDBOOK
+Official Source: Reserve Bank of India - Financial Education / RBI Kehta Hai
+Regulator: RBI
+Official URL: https://rbi.org.in/FinancialEducation/FinancialAwarenessMessages.aspx
+
+1. FINANCIAL EDUCATION AND BORROWING RESPONSIBILITY
+- Borrowing Cost Awareness: Borrowers must understand the total cost of borrowing, which includes not just the nominal interest rate, but processing fees, documentation charges, penalty rates, and compounding frequency. Always ask for the Annual Percentage Rate (APR).
+- Emergency Funds: An emergency fund covering at least 3 to 6 months of essential living expenses should precede speculative investments or unnecessary borrowing.
+- Debt Service Ratio: Total monthly debt obligations (EMIs) should ideally not exceed 40-50% of net monthly income to prevent default and financial stress.
+
+2. FRAUD AWARENESS AND CYBER THREAT WARNINGS
+- Never Share Credentials: RBI never asks for confidential banking details. Never share OTP (One Time Password), UPI PIN, debit/credit card PIN, CVV, Net Banking password, or ATM PIN with anyone under any pretext.
+- Unrealistic Returns and Ponzi Schemes: Legitimate investments carry risk and cannot guarantee extraordinary returns. Entities promising 20%, 30%, or 50% risk-free monthly returns are illegal collective investment schemes or fraudulent Ponzi operations. Report unauthorized deposit-taking schemes under the Banning of Unregulated Deposit Schemes (BUDS) Act, 2019 to Sachet portal (sachet.rbi.org.in).
+- Fake Loan Apps and Harassment: Download lending apps only from verified channels and verify if the app is backed by an RBI-registered NBFC or bank. Report illegal loan harassment to local cyber police and the RBI grievance portal (cms.rbi.org.in).
+- Mule Accounts Warning: Never lend your bank account, UPI ID, or SIM card to third parties for money transfers. Allowing account usage for unauthorized fund transfers makes the account holder legally liable as an accomplice to money laundering and cyber fraud under the Prevention of Money Laundering Act (PMLA).

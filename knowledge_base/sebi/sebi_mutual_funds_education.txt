@@ -1,0 +1,28 @@
+SECURITIES AND EXCHANGE BOARD OF INDIA
+INVESTOR GUIDE TO MUTUAL FUNDS, ETFS, AND ASSET ALLOCATION
+Official Source: SEBI Investor Education Portal
+Regulator: SEBI
+Official URL: https://investor.sebi.gov.in/mutual-funds.html
+Document Type: INVESTOR_EDUCATION
+
+1. WHAT IS A MUTUAL FUND?
+A mutual fund pools money from investors with a common investment objective and invests it in equities, bonds, money market instruments, or other securities according to the scheme's mandate. Each investor owns units representing a proportional share of the fund's assets.
+
+2. NET ASSET VALUE (NAV) AND EXPENSE RATIO
+- NAV represents the market value of the securities held by the scheme divided by the total number of outstanding units, calculated daily after market close.
+- Total Expense Ratio (TER) represents the operational cost of managing the fund, including management fees, administrative expenses, and distribution costs. Lower TER directly benefits long-term compounding. Direct plans have lower TERs than Regular plans because they eliminate distributor commissions.
+
+3. CATEGORIZATION AND RISK-O-METER
+SEBI categorizes mutual funds into standardized categories:
+- Equity Schemes (Large Cap, Mid Cap, Small Cap, Multi Cap, Flexi Cap, ELSS): Higher volatility, growth potential, suitable for longer horizons (5+ years).
+- Debt Schemes (Liquid, Overnight, Short Duration, Corporate Bond, Gilt): Lower volatility, interest rate risk, credit risk, suitable for capital preservation and short-to-medium horizons.
+- Hybrid Schemes (Balanced Advantage, Aggressive Hybrid, Multi-Asset): Blends equity and debt to balance risk and return.
+Every scheme displays a standardized 'Risk-o-meter' with 6 risk levels: Low, Low to Moderate, Moderate, Moderately High, High, and Very High.
+
+4. EXCHANGE TRADED FUNDS (ETFS)
+ETFs are open-ended mutual funds that track an underlying index (e.g., Nifty 50, BSE Sensex, Gold) and trade on stock exchanges in real time throughout trading hours.
+- Key Characteristics: Passive management, lower expense ratios compared to actively managed funds, intraday liquidity, and demat holding requirement.
+- Tracking Error: The difference between ETF returns and underlying index returns. Investors should evaluate tracking error and on-exchange liquidity (bid-ask spread) when choosing ETFs.
+
+5. DIVERSIFICATION AND ASSET ALLOCATION
+Diversification spreads capital across uncorrelated asset classes (equities, debt, gold, liquid assets) so that a slump in one asset class does not destroy overall portfolio solvency. Asset allocation should align with the investor's specific time horizon and capacity for loss.

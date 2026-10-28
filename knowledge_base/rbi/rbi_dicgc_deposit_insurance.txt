@@ -1,0 +1,29 @@
+DICGC DEPOSIT INSURANCE AND CREDIT GUARANTEE CORPORATION
+A GUIDE TO DEPOSIT INSURANCE IN INDIA
+Official Source: Deposit Insurance and Credit Guarantee Corporation (Wholly owned subsidiary of Reserve Bank of India)
+Official URL: https://www.dicgc.org.in/FD_A-GuideToDepositInsurance.html
+Regulator: DICGC / RBI
+
+1. WHAT IS INSURED UNDER DICGC?
+Under the DICGC Act, 1961 and subsequent amendments (including the Deposit Insurance and Credit Guarantee Corporation (Amendment) Act, 2021), DICGC protects bank deposits in all commercial banks including branches of foreign banks functioning in India, local area banks, small finance banks, payment banks, and all eligible state, central, and primary co-operative banks.
+
+2. MAXIMUM DEPOSIT INSURANCE LIMIT
+Each depositor in a bank is insured up to a maximum of ₹5,00,000 (Rupees Five Lakh) for both principal and interest amount held by them in the same capacity and in the same right as on the date of liquidation/cancellation of bank's licence or the date on which the scheme of amalgamation/merger/reconstruction comes into force.
+Note: The limit was increased from ₹1,00,000 to ₹5,00,000 effective February 4, 2020.
+
+3. SAME CAPACITY AND SAME RIGHT
+- All deposits maintained by a person across multiple branches of the same bank are aggregated together for the ₹5 Lakh limit.
+- If a person has accounts in different capacities (e.g., individual savings account, sole proprietorship account, partner in partnership firm, guardian of a minor, or joint account with different order of names), each distinct capacity is separately insured up to ₹5 Lakh.
+- Deposits held across *different* banks are insured separately up to ₹5 Lakh in each bank.
+
+4. WHAT IS NOT INSURED?
+The following are NOT insured by DICGC:
+(a) Deposits of foreign governments;
+(b) Deposits of Central/State Governments;
+(c) Inter-bank deposits;
+(d) Any amount due on account of and deposit received outside India;
+(e) Any amount which has been specifically exempted by the corporation with the previous approval of RBI.
+Non-Banking Financial Companies (NBFCs) and corporate fixed deposits are NOT covered under DICGC insurance.
+
+5. TIME BOUND PAYOUT (2021 AMENDMENT)
+Under Section 18A of the DICGC Act (2021 Amendment), depositors can access their insured deposits up to ₹5 Lakh within 90 days of a bank being placed under Directions/Moratorium by the RBI.

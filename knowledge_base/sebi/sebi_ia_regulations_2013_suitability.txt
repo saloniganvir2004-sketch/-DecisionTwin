@@ -1,0 +1,32 @@
+SECURITIES AND EXCHANGE BOARD OF INDIA (INVESTMENT ADVISERS) REGULATIONS, 2013
+(As amended by the SEBI (Investment Advisers) (Amendment) Regulations, 2020)
+Regulator: SEBI
+Official URL: https://www.sebi.gov.in/legal/regulations/jan-2013/securities-and-exchange-board-of-india-investment-advisers-regulations-2013_24151.html
+Document Type: BINDING_REGULATION
+
+CHAPTER III: GENERAL OBLIGATIONS AND RESPONSIBILITIES
+
+REGULATION 16: RISK PROFILING
+An investment adviser shall ensure that:
+(a) it obtains from the client such information as is necessary for the purpose of giving investment advice, including the client's:
+    (i) age;
+    (ii) investment objective including time horizon;
+    (iii) investment experience and knowledge;
+    (iv) capacity for absorbing loss;
+    (v) risk tolerance and financial situation;
+(b) a sound process is followed for assessing the information for risk profiling;
+(c) tools and software used for risk profiling are fit for purpose, and any risk profiling methodology is clearly documented and disclosed to the client;
+(d) risk profile of the client is communicated to the client after risk profiling is done;
+(e) information gathered from the client is kept confidential.
+
+REGULATION 17: SUITABILITY
+An investment adviser shall ensure that:
+(a) All investments on which investment advice is provided are suitable to the client's risk profile and financial situation.
+(b) It has a reasonable basis for believing that a recommendation or transaction is suitable for the client on the basis of the facts disclosed by the client and through the risk profile.
+(c) It shall not recommend any investment product to the client which does not match the risk profile and objectives of the client.
+(d) Whenever a recommendation is made to purchase a specified security, it shall ensure that the client has reasonable capacity to bear any related investment risks commensurate with the investment objective of the client.
+(e) Where a client is unwilling to provide the necessary information, or provides insufficient information, the investment adviser shall decline to provide investment advice.
+
+REGULATION 19: DISCLOSURES TO CLIENTS
+(1) An investment adviser shall disclose to the client its registration status, affiliations, conflicts of interest, and holding or position in financial products or securities that are subject matter of advice.
+(2) An investment adviser shall not make any promise or guarantee of returns or capital preservation to clients.

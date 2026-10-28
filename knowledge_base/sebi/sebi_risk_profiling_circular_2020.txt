@@ -1,0 +1,30 @@
+SECURITIES AND EXCHANGE BOARD OF INDIA
+CIRCULAR: GUIDELINES FOR INVESTMENT ADVISERS
+Circular No: SEBI/HO/IMD/DF1/CIR/P/2020/182
+Dated: September 23, 2020
+Regulator: SEBI
+Official URL: https://www.sebi.gov.in/legal/circulars/sep-2020/guidelines-for-investment-advisers_47640.html
+Document Type: DIRECTION_CIRCULAR
+
+1. RISK PROFILING MANDATES
+1.1 Information Gathering:
+Investment Advisers (IAs) shall assess the risk appetite of the client through a structured questionnaire covering:
+- Age and family commitments
+- Investment goal and investment horizon
+- Income, regular expenses, and current investments
+- Existing liabilities and emergency funds
+- Understanding of risks associated with investment products
+- Prior experience in capital markets and financial products
+
+1.2 Distinction Between Risk Tolerance and Capacity for Loss:
+Risk profiling must distinguish between an investor's psychological 'willingness' to take risk (risk tolerance) and their actual financial 'ability' or capacity to absorb losses without affecting essential living needs (capacity for loss). A client who expresses willingness to take high risk but lacks the financial buffer cannot be assigned a high-risk investment recommendation.
+
+1.3 Prohibition of Vague or Leading Questionnaires:
+Questionnaires must avoid leading questions that bias clients toward higher risk products. Scoring matrices and profiling rubrics must be auditable, repeatable, and documented.
+
+2. SUITABILITY ASSESSMENT AND CONFLICTS OF INTEREST
+2.1 Client Consent and Agreement:
+No advice shall be rendered without an explicit client agreement defining the scope of service, fee limits prescribed by SEBI, and dispute resolution mechanism.
+
+2.2 Prohibition of Assured Return Claims:
+No registered adviser or intermediary shall assure or guarantee any fixed return on securities investments or offer portfolio schemes with guaranteed profit sharing.
