@@ -46,6 +46,12 @@ from src.data_validation import (
     validate_dataset,
 )
 from src.investment_ui import render_investment_intelligence_page
+from src.market_data_ui import render_market_data_page
+from src.technical_analysis_ui import render_technical_analysis_page
+from src.fundamental_analysis_ui import render_fundamental_analysis_page
+from src.policy_intelligence_ui import render_policy_intelligence_page
+from src.reinforcement_learning_ui import render_reinforcement_learning_page
+from src.portfolio_thesis_ui import render_portfolio_thesis_page
 from src.decision_engine import (
     calculate_cost_reversal_threshold,
     calculate_elasticity_reversal_threshold,
@@ -208,11 +214,42 @@ def main():
             "3. Decision Lab",
             "4. Decision Journal",
             "5. Investment Intelligence & Learning",
+            "6. Market Data",
+            "7. Technical Analysis",
+            "8. Fundamental Analysis",
+            "9. Indian Budget and Policy Intelligence",
+            "10. Reinforcement Learning Simulation",
+            "11. Portfolio Thesis Monitor",
         ],
         label_visibility="collapsed",
     )
 
     st.sidebar.divider()
+
+    if "6. Market Data" in selected_page:
+        render_market_data_page()
+        return
+
+    if "7. Technical Analysis" in selected_page:
+        render_technical_analysis_page()
+        return
+
+    if "8. Fundamental Analysis" in selected_page:
+        render_fundamental_analysis_page()
+        return
+
+    if "9. Indian Budget and Policy Intelligence" in selected_page:
+        render_policy_intelligence_page()
+        return
+
+    if "10. Reinforcement Learning Simulation" in selected_page:
+        render_reinforcement_learning_page()
+        return
+
+    if "11. Portfolio Thesis Monitor" in selected_page:
+        render_portfolio_thesis_page()
+        return
+
 
     if "5. Investment Intelligence & Learning" in selected_page:
         st.sidebar.info("Currently viewing Investment Intelligence & Learning. Select pages 1-4 for business retail analytics.")

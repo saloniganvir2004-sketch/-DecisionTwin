@@ -1,0 +1,20 @@
+[
+  {
+    "id": "TH-20261028-001",
+    "created_date": "2026-10-28",
+    "company": "Example Company",
+    "ticker": "DEMO",
+    "entry_price": 100.0,
+    "position_size": 10.0,
+    "investment_thesis": "The company may benefit from sustained revenue growth and improving profitability.",
+    "key_assumptions": "Revenue growth continues and operating margins remain stable.",
+    "evidence_to_monitor": "Quarterly revenue growth, operating margin, debt levels, and management guidance.",
+    "invalidation_conditions": "Revenue growth weakens materially for consecutive quarters or debt increases beyond the investor\u2019s predefined tolerance.",
+    "review_date": "2026-11-27",
+    "status": "Intact",
+    "latest_observation": "",
+    "observation_date": "",
+    "price_note": "",
+    "review_notes": ""
+  }
+]

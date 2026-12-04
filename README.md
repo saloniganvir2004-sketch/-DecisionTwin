@@ -1,11 +1,22 @@
 # DecisionTwin
 
-**Hybrid AI Business Decision Intelligence & Regulatory Investment Education System**  
+**Hybrid AI Business Decision Intelligence & Regulatory Investment Education System**
 *MSc AI & Data Analytics Research Project*
 
 DecisionTwin is an open-source, local-first decision simulation, business analytics, and investor education platform. It combines time-series machine learning, conformal prediction uncertainty estimation, statistical change-point detection, Monte Carlo scenario simulation, Conditional Value at Risk (CVaR) optimization, and decision-reversal sensitivity thresholds with a verified Indian regulatory knowledge base (RBI, SEBI, DICGC) and transparent investment risk profiling.
 
 Strictly local-first: **Zero cloud dependencies, zero paid APIs, zero external LLM API costs.**
+
+## Dashboard Preview
+
+![DecisionTwin Dashboard](assets/dashboard-overview.png)
+
+## Project Ownership
+
+**Developer:** Saloni Ganvir
+**Academic Program:** MSc Artificial Intelligence & Data Analytics
+**Institution:** Amity University Noida
+
 
 ---
 
@@ -121,13 +132,12 @@ ok, msg = kb.ingest_document(new_source, "Clean extracted official text...")
 ### 1. Environment Setup
 
 ```bash
-# Activate existing virtual environment
+cd ~/Projects/DecisionTwin
+python3 -m venv .venv
 source .venv/bin/activate
-
-# Or create fresh if needed:
-# python3 -m venv .venv
-# source .venv/bin/activate
-# pip install -r requirements.txt
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+pip install openpyxl
 ```
 
 ### 2. Dataset Setup
@@ -141,7 +151,7 @@ shasum -a 256 "data/raw/Online Retail.xlsx"
 
 ### 3. Run Automated Tests
 
-The complete test suite contains **67 tests** across 8 test suites and runs in ~11 seconds:
+The complete test suite contains **67 tests (verified passing)** across 8 test suites and runs in ~11 seconds:
 ```bash
 python -m pytest tests/ -q
 ```
